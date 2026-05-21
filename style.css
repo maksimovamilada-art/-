@@ -1,0 +1,120 @@
+body {
+  font-family: "Century Gothic", sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff0f5;
+}
+
+/* НАВИГАЦИЯ */
+nav {
+  background: linear-gradient(90deg, #ff7aa2, #ffb3c6);
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: white;
+  color: #ff4d88;
+}
+
+/* КОНТЕЙНЕР */
+.container {
+  padding: 20px;
+}
+
+/* КАРТОЧКИ ВРАЧЕЙ */
+.doctor-card {
+  background: white;
+  width: 220px;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  display: inline-block;
+  margin: 10px;
+}
+
+.doctor-card:hover {
+  transform: translateY(-10px);
+}
+
+.doctor-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* КНОПКИ */
+button {
+  background: #ff4d88;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff1f6b;
+}
+
+/* 📱 МОБИЛЬНАЯ ВЕРСИЯ */
+max-width: 768px {
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav a {
+    display: block;
+    margin: 5px 0;
+  }
+
+  .doctor-card {
+    width: 90%;
+    display: block;
+    margin: 10px auto;
+  }
+
+  .container {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  button, .btn {
+    width: 100%;
+    font-size: 16px;
+  }
+
+}
+
+nav {
+  position: sticky;
+  top: 0;
+}
